@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  --background: #121212;
+  --foreground: #ffffff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  cursor: none;
+}
+
+/* Hide cursor universally on interactables except inputs where we might need I-beam */
+a, button, [role="button"] {
+  cursor: none !important;
+}
